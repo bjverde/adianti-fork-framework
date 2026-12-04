@@ -23,9 +23,9 @@ return [
         ]
     ],
     'system' =>  [
-        'system_version' => '8.7.0',
+        'system_version' => '8.7.0.4',
         'system_name_sub' => 'Fork do Adianti FrameWork',
         'adianti_min_version' => '8.7.0',
-        'formdin_min_version' => '5.15.0',
+        'formdin_min_version' => '5.16.0',
     ],
 ];
